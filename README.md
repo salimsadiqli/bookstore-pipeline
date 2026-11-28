@@ -151,4 +151,5 @@ Sorğu `ROW_NUMBER()` pəncərə funksiyasından istifadə edir. Yalnız tamamla
 - Fərqli adla təkrarlanan müştərilər üçün mənbə sistemində etibarlı yenilənmə vaxtı və ya düzəliş qaydası müəyyənləşdirərdim.
 
 Sərf olunan vaxt: təxminən 6 saat (datanın araşdırılması, kod, test və README daxil).
+
 AI alətlərindən istifadə: AI-dan (Devin) datadakı problemləri tapmaq, pipeline kodunun və SQL sorğularının ilk variantını yazmaq, README-ni tərtib etmək üçün istifadə etdim; kodu oxuyub başa düşdüm, lokal Docker-də işlədib nəticələri yoxladım.
